@@ -67,7 +67,34 @@ footer{background:var(--ink);color:#fff;padding-block:56px 40px}footer .f{displa
 .bar{display:flex;gap:10px;position:sticky;bottom:0;z-index:8;background:#fff;padding:10px 20px calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}.bar .btn{flex:1;min-height:50px;padding:12px}}
 @media(max-width:480px){form .h{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.roll b{animation:none}.go{transition:none}.hold{display:none}.run{animation:none;width:auto;flex-wrap:wrap;gap:20px;padding-inline:max(5vw,20px);max-width:calc(1160px + 2*max(5vw,20px));margin:auto}.run figure{margin:0;flex:1 1 300px;width:auto}.run [aria-hidden]{display:none}}
-@media(max-width:760px){.steps{gap:38px}.steps .on .scene{transform:none}.scene{margin-bottom:18px}.fact p{font-size:18px}}</style>
+@media(max-width:760px){.steps{gap:38px}.steps .on .scene{transform:none}.scene{margin-bottom:18px}.fact p{font-size:18px}}
+@media(min-width:761px){
+:root{--hd:76px}html{scroll-padding-top:var(--hd)}.top .in{height:calc(var(--hd) - 1px)}
+section{padding-block:clamp(18px,10svh - 24px,112px)}.hero{padding-block:clamp(18px,5svh - 6px,52px)}.assure{padding-block:0}.more{padding-top:0}
+.hero h1{font-size:clamp(46px,min(6.300vw,12svh),92px)}.hero .pic{max-width:calc((100svh - var(--hd) - 60px)*1.411);width:100%;justify-self:end}
+.jacket .view{aspect-ratio:auto;height:clamp(290px,100svh - var(--hd) - 20svh - 64px,680px)}.jacket .view img{object-fit:contain}
+.give{padding-block:clamp(18px,8svh - 20px,104px)}.give .num{font-size:clamp(120px,min(19vw,29svh),268px)}
+.steps{--w:calc((100svh - var(--hd) - 190px)*1.143);grid-template-columns:repeat(3,minmax(0,min(var(--w),100%/3 - 22px)));justify-content:space-between;column-gap:0}
+}
+@media(min-width:761px) and (max-height:820px){
+.hd{margin-bottom:22px}.scene{margin-bottom:14px}.list a{padding-block:15px}.ask .lead{margin:12px 0 14px}.terms{margin-top:14px}.run figure{padding:24px 26px}
+.give h2{font-size:clamp(28px,min(3.300vw,5.600svh),40px)}.give .num{margin-bottom:.1em}.give .t{font-size:18px;line-height:1.5;margin:14px 0 20px}
+.facts{padding:clamp(16px,3.400svh,28px) clamp(24px,2.600vw,34px)}.fact,.two5{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1fr);gap:24px;align-items:center;padding:clamp(12px,2.600svh,22px) 0}.fact p{margin:0;font-size:17px}.fact b{font-size:clamp(44px,8.500svh,64px)}.src{padding-top:12px}
+form{gap:14px}form input,form select{min-height:48px}textarea{min-height:76px}
+}
+@media(min-width:761px) and (max-height:680px){
+:root{--hd:60px}.top .logo{font-size:24px}.top .logo svg{width:30px;height:30px}h2{font-size:clamp(28px,3vw,36px)}
+.btn{min-height:46px;padding:10px 22px;font-size:16px}.hold{min-height:40px;padding:6px 16px}
+.hero .say{margin:14px 0 18px;font-size:19px}.from{margin-top:14px}.assure ul{padding-block:16px}
+#how .hd{margin-bottom:14px}.scene{margin-bottom:12px}.steps b{width:38px;height:38px}.steps b i{width:32px;height:32px}.steps h3{font-size:19px}.steps p{font-size:16px;line-height:1.35;margin-top:2px}.steps li{grid-template-columns:38px 1fr;column-gap:14px}
+.list a{padding-block:11px}.list h3{font-size:18px}.list span{font-size:15px;line-height:1.4}.ic{width:30px;height:30px}
+.jacket .t{font-size:17px;margin-top:12px}.ctl{margin-top:10px}.ctl button{min-height:40px;padding:6px 15px}.hint{margin-top:8px;font-size:14px}
+.give .t{font-size:17px;margin:10px 0 16px}.why{font-size:15px}
+.run figure{padding:20px 22px;gap:14px}.run blockquote{font-size:17px;line-height:1.45}
+.ask .lead{font-size:17px}.terms{font-size:14px;line-height:1.45}form{gap:10px 16px}form label{font-size:14px}form input,form select{min-height:44px;padding-block:8px;margin-top:4px;font-size:16px}textarea{min-height:60px;margin-top:4px;padding-block:8px;font-size:16px}form small{font-size:13px;line-height:1.4}
+}
+@media(min-width:1800px) and (min-height:900px){.in{max-width:1360px}.steps{--w:calc((100svh - var(--hd) - 260px)*1.143)}.says .hd{max-width:calc(1360px + 2*max(5vw,20px))}body{font-size:18px}.give .in{gap:120px}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="mark" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#f70f79"/><path d="M11 12h18L12 28h17" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ok" viewBox="0 0 20 20"><path d="M3.500 10.500l4.300 4.300L16.500 5.500" fill="none" stroke="#e5086c" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="no" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="#9b8d93" stroke-width="1.800" stroke-linecap="round"/></symbol><symbol id="ph" viewBox="0 0 20 20"><path d="M4 2.500h3l1.500 4-2 1.500a10 10 0 0 0 5.500 5.500l1.500-2 4 1.500v3a1.500 1.500 0 0 1-1.500 1.500A14.500 14.500 0 0 1 2.500 4 1.500 1.500 0 0 1 4 2.500z" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round"/></symbol></defs></svg>
